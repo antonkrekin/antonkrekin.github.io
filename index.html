@@ -1,96 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Персональная страница разработчика">
-    <title>Персональная страница</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Антон Крёкин — Tech Lead / Senior Backend Developer</title>
+  <meta name="description" content="Руковожу командой в travel-tech и запускаю свои сервисы. За 15 лет в бэкенде работал с платёжными системами и маркетплейсами на PHP и Symfony.">
+  <link rel="canonical" href="https://antonkrekin.github.io/">
+  <link rel="alternate" hreflang="ru" href="https://antonkrekin.github.io/">
+  <link rel="alternate" hreflang="en" href="https://antonkrekin.github.io/en.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=2">
 </head>
-<body>
-    <main class="container">
-        <section class="hero">
-            <div class="hero-photo">
-                <div class="photo-placeholder">
-                    <span>Фото</span>
-                </div>
-            </div>
-            <h1 class="hero-name">Антон Крёкин</h1>
-            <p class="hero-description">
-                Разработчик веб-приложений. Создаю проекты, которые решают реальные задачи.
-            </p>
-            <div class="hero-links">
-                <a href="cv.html" class="social-link cv-link">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 2l5 5h-5V4zM6 20V4h6v6h6v10H6z"/>
-                    </svg>
-                    Резюме
-                </a>
-                <a href="https://github.com/nevinny" target="_blank" rel="noopener" class="social-link">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-                    </svg>
-                    GitHub
-                </a>
-                <a href="https://t.me/@zyablik" target="_blank" rel="noopener" class="social-link">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
-                    </svg>
-                    Telegram
-                </a>
-            </div>
-        </section>
-
-        <section class="projects">
-            <h2 class="section-title">Проекты</h2>
-            <div class="projects-grid">
-                <a href="https://minerdash.ru" target="_blank" rel="noopener" class="project-card">
-                    <h3 class="project-name">minerdash.ru</h3>
-                    <span class="project-arrow">→</span>
-                </a>
-                <a href="https://wearbase.ru" target="_blank" rel="noopener" class="project-card">
-                    <h3 class="project-name">wearbase.ru</h3>
-                    <span class="project-arrow">→</span>
-                </a>
-                <a href="https://forgetborders.club" target="_blank" rel="noopener" class="project-card">
-                    <h3 class="project-name">forgetborders.club</h3>
-                    <span class="project-arrow">→</span>
-                </a>
-                <a href="https://ii-catalog.ru" target="_blank" rel="noopener" class="project-card">
-                    <h3 class="project-name">ii-catalog.ru</h3>
-                    <span class="project-arrow">→</span>
-                </a>
-                <a href="https://kupon-master.ru" target="_blank" rel="noopener" class="project-card">
-                    <h3 class="project-name">kupon-master.ru</h3>
-                    <span class="project-arrow">→</span>
-                </a>
-            </div>
-        </section>
-
-        <section class="contacts">
-            <h2 class="section-title">Контакты</h2>
-            <div class="contacts-list">
-                <a href="mailto:nevinny@gmail.com" class="contact-item">
-                    <span class="contact-icon">✉</span>
-                    <span class="contact-value">nevinny@gmail.com</span>
-                </a>
-                <a href="tel:+79265565231" class="contact-item">
-                    <span class="contact-icon">☎</span>
-                    <span class="contact-value">7 (926) 556-52-31</span>
-                </a>
-                <a href="https://t.me/@zyablik" target="_blank" rel="noopener" class="contact-item">
-                    <span class="contact-icon">💬</span>
-                    <span class="contact-value">@zyablik</span>
-                </a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>© 2026</p>
-    </footer>
+<body id="top">
+  <header class="wrap mast">
+    <a class="brand" href="#top" aria-label="Антон Крёкин">AK<span>_</span></a>
+    <nav aria-label="Навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="lang"><b>RU</b> / <a href="en.html" hreflang="en" lang="en" aria-label="English">EN</a></div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="bio">
+        <h1>Антон Крёкин</h1>
+        <p class="role">Tech Lead <span>/</span> Senior Backend Developer</p>
+        <p class="intro">Руковожу командой в travel-tech и запускаю свои сервисы. За 15 лет в бэкенде работал с платёжными системами и маркетплейсами на PHP и Symfony.</p>
+        <div class="actions">
+          <a class="primary" href="cv.html">Резюме <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+          <a href="https://t.me/zyablik"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.1 10.6 20.8 3c1.2-.5 1.8.1 1.6 1.5l-3.1 15.1c-.2 1.1-.9 1.4-1.9.9l-5.3-3.9-2.6 2.5c-.3.3-.5.5-.9.5l.4-5.4 9.8-8.8c.4-.4-.1-.6-.6-.3L6.1 12.8 1.9 11.5c-.8-.2-.7-.6.2-.9Z"/></svg>Telegram</a>
+        <a href="https://github.com/nevinny"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.11.79-.25.79-.56v-2.2c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.19-3.12-.12-.29-.51-1.47.11-3.07 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.12 3.07.74.81 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.23c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+        </div>
+      </div>
+      <div class="art"><img src="assets/terminal.svg" width="540" height="460" fetchpriority="high" alt=""></div>
+    </section>
+    <section class="folio" id="projects">
+      <h2>Серия <span>*base.ru</span></h2>
+      <div class="projects">
+      <a class="project castbase" href="https://castbase.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/castbase.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>Castbase <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Сервис автопостинга. Через API или MCP можно запланировать видео для YouTube и публикации в Instagram.</p>
+      </a>
+      <a class="project wearbase" href="https://wearbase.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/wearbase.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>Wearbase <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Каталог российских брендов одежды. Помогает найти марку по стилю и городу, посмотреть коллекции и собрать гардероб.</p>
+      </a>
+      <a class="project pcpricebase" href="https://pcpricebase.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/pcpricebase.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>PCPriceBase <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Сравнение цен на комплектующие для серверов и ПК. Поиск по модели или артикулу собирает предложения магазинов на одной странице.</p>
+      </a>
+      <a class="project roombase" href="https://roombase.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/roombase.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>Roombase <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Поиск мебельных мастерских и салонов по городам. Можно посмотреть работы и связаться с производителем напрямую.</p>
+      </a>
+      </div>
+    </section>
+    <section class="folio" id="more">
+      <h2>Другие проекты</h2>
+      <div class="projects">
+      <a class="project ii-catalog" href="https://ii-catalog.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/ii-catalog.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>ИИ-каталог <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Каталог ИИ-инструментов с поиском по задачам, подборками бесплатных сервисов и библиотекой промптов.</p>
+      </a>
+      <a class="project minerdash" href="https://minerdash.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/minerdash.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>MinerDash <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Создал сервис для промышленного майнинга. Подключил более 20 поставщиков оборудования и добавил учёт техники и доходов.</p>
+      </a>
+      <a class="project kupon-master" href="https://kupon-master.ru/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/kupon-master.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>Kupon-Master <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Промокоды и скидки с поиском по магазинам и категориям товаров.</p>
+      </a>
+      <a class="project forgetborders" href="https://forgetborders.club/" target="_blank" rel="noopener noreferrer">
+        <div class="preview"><img src="assets/sites/forgetborders.webp" width="1380" height="820" alt="" loading="lazy"></div>
+        <h3>Безгранично <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></h3>
+        <p>Сервис для покупок за рубежом. Заказ и доставку через путешественников можно оформить в Telegram.</p>
+      </a>
+      </div>
+    </section>
+    <section class="folio" id="cases">
+      <h2>Инженерные кейсы</h2>
+      <details>
+        <summary><span class="metric">1,5–2,2 с → 20 мс</span><span>Выборка задачи из очереди</span><i aria-hidden="true"></i></summary>
+        <p>В очереди накопилось 1,47 млн задач. Воркеры тратили до 2,2 секунды, чтобы найти следующую. Я добавил составной индекс под этот запрос. Выборка одной задачи стала занимать около 20 мс. Разбор накопившейся очереди требовал отдельной работы.</p>
+      </details>
+      <details>
+        <summary><span class="metric">9 → 1 000+</span><span>Файлы с тестами в PHP-монолите</span><i aria-hidden="true"></i></summary>
+        <p>Когда я начал работу с монолитом, в нём было девять файлов с тестами. Мы добавили проверки на PHPUnit и Pest, а пользовательские сценарии покрыли в Playwright. Теперь тестовых файлов больше тысячи. Я встроил их запуск и статический анализ в GitLab CI.</p>
+      </details>
+      <details>
+        <summary><span class="metric">19 AI-агентов</span><span>Как я организовал разработку</span><i aria-hidden="true"></i></summary>
+        <p>Я определяю архитектуру и критерии приёмки. Один агент исследует код, другой вносит изменения, а третий независимо проверяет их. После тестов и выкладки проверяю ключевые сценарии и слежу за ошибками в Sentry и Grafana.</p>
+      </details>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Связаться со мной</h2>
+      <a class="mail" href="mailto:nevinny@gmail.com">nevinny@gmail.com <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <div class="actions">
+        <a href="https://t.me/zyablik"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.1 10.6 20.8 3c1.2-.5 1.8.1 1.6 1.5l-3.1 15.1c-.2 1.1-.9 1.4-1.9.9l-5.3-3.9-2.6 2.5c-.3.3-.5.5-.9.5l.4-5.4 9.8-8.8c.4-.4-.1-.6-.6-.3L6.1 12.8 1.9 11.5c-.8-.2-.7-.6.2-.9Z"/></svg>Telegram</a>
+        <a href="https://github.com/nevinny"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.11.79-.25.79-.56v-2.2c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.19-3.12-.12-.29-.51-1.47.11-3.07 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.12 3.07.74.81 1.19 1.85 1.19 3.12 0 4.46-2.72 5.44-5.31 5.73.42.36.79 1.07.79 2.16v3.23c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+        <a href="cv.html">Резюме <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <a class="top" href="#top">Наверх ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

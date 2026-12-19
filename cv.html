@@ -2,176 +2,104 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Резюме PHP/Symfony разработчика">
-    <title>Резюме — PHP/Symfony разработчик</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Резюме Антона Крёкина. Техническое лидерство, PHP/Symfony, финтех и travel-tech.">
+    <title>Резюме Антона Крёкина — Tech Lead</title>
+    <link rel="alternate" hreflang="en" href="cv-en.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css?v=2">
 </head>
-<body>
-    <header class="cv-header">
-        <a href="index.html" class="back-link">← На главную</a>
+<body class="cv">
+    <header class="wrap cv-nav">
+        <a href="index.html">← Портфолио</a>
+        <a href="cv-en.html" hreflang="en" lang="en" aria-label="English résumé">EN</a>
+        <a class="download" href="assets/Anton-Krekin-ru.pdf" download>Скачать PDF</a>
     </header>
 
-    <main class="container">
-        <section class="hero">
-            <div class="hero-photo">
-                <div class="photo-placeholder">
-                    <span>Фото</span>
-                </div>
-            </div>
-            <h1 class="hero-name">PHP/Symfony разработчик</h1>
-            <p class="hero-description">
-                С 14 годами коммерческого опыта. Специализируюсь на backend-архитектуре, проектировании REST API и оптимизации баз данных. Работал в финтехе, SaaS и платёжных системах, в командах от 2 до 15 человек. Умею как строить системы с нуля, так и поддерживать высоконагруженный легаси-код.
-            </p>
-        </section>
+    <main class="wrap resume">
+        <h1>Антон Крёкин</h1>
+        <p class="role">Tech Lead / Senior Backend Developer</p>
+        <div class="cv-contacts">
+            <a href="mailto:nevinny@gmail.com">nevinny@gmail.com</a>
+            <a href="https://t.me/zyablik">t.me/zyablik</a>
+            <a href="https://github.com/nevinny">github.com/nevinny</a>
+            <a href="https://antonkrekin.github.io/">antonkrekin.github.io</a>
+        </div>
+        <p>15 лет разрабатываю на PHP. Проектировал платёжные системы, запускал собственный SaaS. Сейчас руковожу командой в travel-tech. Отвечаю за архитектуру, релизы и качество кода, в том числе написанного AI-агентами.</p>
 
-        <section class="experience">
-            <h2 class="section-title">Опыт работы</h2>
+        <h2>Опыт работы</h2>
 
-            <div class="experience-item">
-                <div class="experience-period">Февраль 2024 — н.в.</div>
-                <div class="experience-content">
-                    <h3 class="experience-company">minerdash.ru</h3>
-                    <p class="experience-position">Backend PHP/Symfony developer</p>
-                    <ul class="experience-description">
-                        <li>Реализовал агрегацию цен на оборудование от 20+ поставщиков. Обрабатывает 6000+ запросов в сутки, экономит более 4 часов ручной работы</li>
-                        <li>Разработал модули финансовой аналитики и учёта оборудования</li>
-                        <li>Настроил интеграции с API майнинг-пулов и Telegram Bot API</li>
-                        <li>Разработал систему приёма платежей в криптовалюте USDT (TRC-20 и ERC-20)</li>
-                    </ul>
-                    <p class="experience-tech">PHP 8.4, Symfony 7, Twig 3, REST API, MySQL</p>
-                </div>
-            </div>
+        <article>
+            <time datetime="2026-05">Май 2026 — настоящее время</time>
+            <h3>Международный travel-tech холдинг (NDA)</h3>
+            <p>Tech Lead</p>
+            <ul>
+                <li>Руковожу командой из 3–5 разработчиков. Отвечаю за архитектуру, релизы и качество маркетплейса аренды авто и других продуктов группы.</li>
+                <li>Построил релизный конвейер с автодеплоем, проверками после выкладки и мониторингом. Команда увеличила число файлов с тестами с 9 до более чем 1 000.</li>
+                <li>Ускорил выборку задачи из очереди с 1,5–2,2 с до ≈20 мс с помощью составного индекса.</li>
+                <li>Организовал разработку с AI-агентами, автоматическими проверками и независимым ревью. За полгода команда объединила около 1 900 запросов на изменения в репозиториях группы.</li>
+            </ul>
+        </article>
 
-            <div class="experience-item">
-                <div class="experience-period">Июль 2023 — Февраль 2024</div>
-                <div class="experience-content">
-                    <h3 class="experience-company">DVUE</h3>
-                    <p class="experience-position">Backend PHP Symfony developer</p>
-                    <ul class="experience-description">
-                        <li>Разработка backend и REST API с нуля на Symfony 6, Yii2 и API Platform 3</li>
-                        <li>Профилирование EXPLAIN + оптимизация индексов дали −30% к median response time</li>
-                        <li>Реализовал систему подписок с конечным автоматом статусов и webhook-уведомлениями</li>
-                        <li>Интегрировал Apple Pay через платёжный шлюз</li>
-                    </ul>
-                    <p class="experience-tech">PHP 8, Symfony 6, API Platform 3, Yii2, MySQL 8.2, Docker, Git</p>
-                </div>
-            </div>
+        <article>
+            <time datetime="2024-02">Февраль 2024 — май 2026</time>
+            <h3>MinerDash</h3>
+            <p>Solo Founder / Backend Lead</p>
+            <ul>
+                <li>Создал SaaS для промышленного майнинга. Агрегатор собирал цены от 20+ поставщиков оборудования и обрабатывал 6 000+ запросов в сутки.</li>
+                <li>Разработал финансовую аналитику, учёт оборудования, биллинг и интеграции с API майнинг-пулов.</li>
+            </ul>
+        </article>
 
-            <div class="experience-item">
-                <div class="experience-period">Май 2021 — Июнь 2023</div>
-                <div class="experience-content">
-                    <h3 class="experience-company">Финансовая организация (NDA)</h3>
-                    <p class="experience-position">Backend PHP developer</p>
-                    <ul class="experience-description">
-                        <li>Спроектировал систему учёта с двойной записью (double-entry bookkeeping)</li>
-                        <li>Реализовал импорт/экспорт банковских выписок и интеграцию с банковскими API</li>
-                        <li>Разработал личные кабинеты клиентов: баланс, история операций, инициация платежей</li>
-                        <li>Построил модуль аналитики: сводные отчёты по движению средств</li>
-                    </ul>
-                    <p class="experience-tech">PHP 8, MySQL, jQuery, REST API, Linux</p>
-                </div>
-            </div>
+        <article>
+            <time datetime="2023-07">Июль 2023 — февраль 2024</time>
+            <h3>DVUE</h3>
+            <p>Backend PHP/Symfony Developer</p>
+            <ul>
+                <li>Разработал бэкенд и REST API, внедрил подписки с webhook-уведомлениями и интегрировал Apple Pay.</li>
+                <li>Снизил медианное время ответа на 30% за счёт анализа планов запросов и оптимизации индексов.</li>
+            </ul>
+        </article>
 
-            <div class="experience-item">
-                <div class="experience-period">Июнь 2017 — Апрель 2021</div>
-                <div class="experience-content">
-                    <h3 class="experience-company">Ecommpay</h3>
-                    <p class="experience-position">Главный программист</p>
-                    <ul class="experience-description">
-                        <li>Разработка и поддержка BackOffice-платформы платёжной системы (1100+ задач)</li>
-                        <li>Горизонтальное шардирование таблиц БД — снизил нагрузку на Percona</li>
-                        <li>Создал систему мастер-визардов для сложных бизнес-процессов</li>
-                        <li>Full-text quick search по всем сущностям системы без Elasticsearch</li>
-                    </ul>
-                    <p class="experience-tech">PHP 7, Symfony 3.4, Percona 8.0, MySQL, Nginx, Git, Jira, Vagrant</p>
-                </div>
-            </div>
+        <article>
+            <time datetime="2021-05">Май 2021 — июнь 2023</time>
+            <h3>Финансовая организация (NDA)</h3>
+            <p>Backend PHP Developer</p>
+            <ul>
+                <li>Спроектировал систему учёта с двойной записью, интегрировал банковские API и разработал обработку выписок.</li>
+                <li>Разработал кабинеты клиентов с балансом, историей операций и инициацией платежей.</li>
+            </ul>
+        </article>
 
-            <div class="experience-item">
-                <div class="experience-period">Декабрь 2011 — Июнь 2017</div>
-                <div class="experience-content">
-                    <h3 class="experience-company">Финансовая организация (NDA)</h3>
-                    <p class="experience-position">Ведущий программист</p>
-                    <ul class="experience-description">
-                        <li>Проектирование и разработка внутренних сервисов с нуля</li>
-                        <li>Разработка публичных и клиентских разделов сайтов компании</li>
-                        <li>Выстроил процесс разработки: структура проектов, стандарты кода, деплой</li>
-                    </ul>
-                    <p class="experience-tech">PHP 5, MySQL (триггеры, хранимые процедуры), Apache, Linux, HTML/CSS, JavaScript, jQuery, Smarty</p>
-                </div>
-            </div>
-        </section>
+        <article>
+            <time datetime="2017-06">Июнь 2017 — апрель 2021</time>
+            <h3>Ecommpay</h3>
+            <p>Главный программист</p>
+            <ul>
+                <li>Развивал Back Office платёжной системы, внедрил полнотекстовый поиск и пошаговые формы для внутренних процессов.</li>
+                <li>Внедрил горизонтальное шардирование таблиц, чтобы снизить нагрузку на Percona.</li>
+            </ul>
+        </article>
 
-        <section class="skills">
-            <h2 class="section-title">Навыки</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Продвинутый уровень</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">PHP 8+</span>
-                        <span class="skill-tag">Symfony 6/7</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">REST API</span>
-                        <span class="skill-tag">API Platform</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Средний уровень</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Linux</span>
-                        <span class="skill-tag">Twig</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3 class="skill-category-title">Базовый уровень</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">Vue.js</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                        <span class="skill-tag">Redis</span>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <article>
+            <time datetime="2011-12">Декабрь 2011 — июнь 2017</time>
+            <h3>Финансовая организация (NDA)</h3>
+            <p>Ведущий программист</p>
+            <ul>
+                <li>Проектировал внутренние сервисы и клиентские разделы сайтов. Ввёл единые стандарты кода и процесс выкладки.</li>
+            </ul>
+        </article>
 
-        <section class="education">
-            <h2 class="section-title">Образование</h2>
-            <div class="education-item">
-                <div class="education-period">2002 — неоконченное</div>
-                <div class="education-content">
-                    <h3 class="education-name">Московский Государственный Институт Инженерной Экологии</h3>
-                </div>
-            </div>
-        </section>
+        <h2>Навыки</h2>
+        <ul>
+            <li><strong>Архитектура и бэкенд</strong> — PHP 8, Symfony, REST API, API Platform, Doctrine ORM.</li>
+            <li><strong>Данные и интеграции</strong> — MySQL, PostgreSQL, Redis, RabbitMQ, ClickHouse, Elasticsearch.</li>
+            <li><strong>Релизы и качество</strong> — GitLab CI, Docker, Ansible, PHPUnit, Pest, Playwright, PHPStan, Sentry, Grafana.</li>
+            <li><strong>Техническое лидерство</strong> — проектирование, ревью кода, управление релизами и разработка с AI-агентами.</li>
+        </ul>
 
-        <section class="contacts">
-            <h2 class="section-title">Контакты</h2>
-            <div class="contacts-list">
-                <a href="mailto:nevinny@gmail.com" class="contact-item">
-                    <span class="contact-icon">✉</span>
-                    <span class="contact-value">nevinny@gmail.com</span>
-                </a>
-                <a href="tel:+79265565231" class="contact-item">
-                    <span class="contact-icon">☎</span>
-                    <span class="contact-value">7 (926) 556-52-31</span>
-                </a>
-                <a href="https://t.me/zyablik" target="_blank" rel="noopener" class="contact-item">
-                    <span class="contact-icon">💬</span>
-                    <span class="contact-value">@zyablik</span>
-                </a>
-            </div>
-        </section>
+        <h2>Образование</h2>
+        <p>Московский государственный институт инженерной экологии, неоконченное высшее образование.</p>
     </main>
-
-    <footer class="footer">
-        <p>© 2026</p>
-    </footer>
 </body>
 </html>
