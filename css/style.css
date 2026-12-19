@@ -79,8 +79,12 @@ details[open] i::after { transform:none }
 details p { margin:0 7% 32px 34%; color:var(--secondary); font-size:18px }
 footer { background:var(--blue); color:white; padding:62px 0 35px }
 footer h2 { font-size:22px; font-weight:490; letter-spacing:-.02em }
-.mail { font-size:clamp(28px,5.75vw,88px); letter-spacing:-.065em; width:fit-content; gap:.3em; font-weight:550; margin:8px 0 48px }
+.mail { font-size:clamp(28px,5.75vw,88px); letter-spacing:-.065em; width:fit-content; gap:.3em; font-weight:550; margin:8px 0 0 }
 .mail .arrow { width:.85em; height:.85em }
+.contact-main { display:flex; align-items:center; justify-content:space-between; margin-bottom:44px }
+.qr { display:block; overflow:hidden; position:relative; flex:none; width:clamp(155px,14vw,200px); aspect-ratio:700/768; border-radius:20px; background:white }
+/* Keep the original Telegram image intact and show its central white panel. */
+.qr img { position:absolute; width:154.286%; top:-78.65%; left:-27.143% }
 footer .actions { margin:0; border-top:1px solid #ffffff60; padding-top:21px }
 footer a:hover { color:white; text-decoration:underline; text-underline-offset:.16em; text-decoration-thickness:1px }
 footer :focus-visible { outline-color:white }
@@ -152,8 +156,10 @@ footer :focus-visible { outline-color:white }
   .primary { padding:11px 15px }
   footer { padding:42px 0 18px }
   footer h2 { font-size:18px }
+  .contact-main { flex-direction:column; gap:26px; align-items:flex-start; margin-bottom:30px }
+  .qr { width:164px; border-radius:16px }
   footer .actions { gap:0 16px }
-  .mail { font-size:7.7vw; margin-bottom:32px }
+  .mail { font-size:7.7vw; margin-bottom:0 }
 }
 @media(max-width:430px) {
   .hero { padding-top:44px }
