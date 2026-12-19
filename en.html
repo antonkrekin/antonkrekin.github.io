@@ -9,7 +9,7 @@
   <link rel="alternate" hreflang="ru" href="https://antonkrekin.github.io/">
   <link rel="alternate" hreflang="en" href="https://antonkrekin.github.io/en.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body id="top">
   <header class="wrap mast">
@@ -88,16 +88,29 @@
     <section class="folio" id="cases">
       <h2>Engineering case studies</h2>
       <details>
-        <summary><span class="metric">1.5–2.2 s → 20 ms</span><span>Queue job lookup</span><i aria-hidden="true"></i></summary>
-        <p>With 1.47 million jobs in the queue, a worker took up to 2.2 seconds to find the next job. I added a composite index for that query, bringing lookup time down to about 20 ms. Clearing the backlog was a separate task.</p>
+        <summary><span class="metric">1.5–2.2 s → 17–28 ms</span><span>Finding the next job in a MySQL queue</span><i aria-hidden="true"></i></summary>
+        <p>With 1.47 million background jobs waiting, workers spent up to 2.2 seconds looking for a single high-priority job. I checked the query plan with EXPLAIN. MySQL was scanning the primary index even though the worker only needed available jobs in one queue.</p>
+        <p>I added a composite index covering queue selection, availability and job order. MySQL chose it without a hint. Repeating the same production queries took 17–28 ms per high-priority lookup. Clearing the backlog was a separate task.</p>
       </details>
       <details>
-        <summary><span class="metric">9 → 1,000+</span><span>Test files in a PHP monolith</span><i aria-hidden="true"></i></summary>
-        <p>The monolith had nine test files when I joined. We added PHPUnit and Pest tests and covered user journeys in Playwright. The suite grew to over a thousand files. I integrated the tests and static analysis into GitLab CI.</p>
+        <summary><span class="metric">1,216 issues</span><span>Auditing a backlog with AI agents</span><i aria-hidden="true"></i></summary>
+        <p>Some tickets were still open after the team had implemented the work. I split the audit among eight AI agents. We checked their findings against GitLab history and the code on the development branch.</p>
+        <p>We closed 90 tickets. We found completed implementations for 79 and corrected the status of another 11. Each ticket got a note explaining the decision. We set aside possible duplicates and conflicting requirements for human review.</p>
       </details>
       <details>
-        <summary><span class="metric">19 AI agents</span><span>How I work with coding agents</span><i aria-hidden="true"></i></summary>
-        <p>I own the architecture and set acceptance criteria. One agent traces the relevant code, another implements the change and a third reviews it independently. After tests and deployment, I check key user journeys and monitor errors in Sentry and Grafana.</p>
+        <summary><span class="metric">0.26% overall gap</span><span>Reconciling a payment ledger with finance</span><i aria-hidden="true"></i></summary>
+        <p>To work out how much of each payment the marketplace kept, I designed a double-entry ledger. I stored amounts as integers in minor currency units, such as cents, and checked that the individual shares added up to each payment.</p>
+        <p>Of 222 rows in the finance report, 185 were directly comparable. Commission totals differed by 0.14% for those rows and by 0.26% across the full report. I investigated refunds, exchange rate differences and missing transactions separately.</p>
+      </details>
+      <details>
+        <summary><span class="metric">1.47 MB per miss</span><span>Why cache updates slowed Redis down</span><i aria-hidden="true"></i></summary>
+        <p>On each cache miss, the application fetched every key associated with a tag, appended one entry and wrote the entire list back to Redis. For one popular tag the list reached 1.47 MB. Each read took 11–33 ms.</p>
+        <p>We replaced the serialized list with a Redis set so the application could add one key with SADD. Before the change, SLOWLOG recorded about 14.5 slow reads per second for that key. It recorded none during a 15-second check after deployment.</p>
+      </details>
+      <details>
+        <summary><span class="metric">1,471 → 535</span><span>Introducing PHPStan to a large monolith</span><i aria-hidden="true"></i></summary>
+        <p>PHPStan initially reported 1,471 issues at level 4. I recorded them in a baseline so we could block new errors in GitLab CI while the team worked through existing ones.</p>
+        <p>I added a fast local check for changed files. Between July and November 2026, the baseline fell to 535 issues at the same analysis level. The team also expanded the monolith’s test suite to over a thousand files.</p>
       </details>
     </section>
   </main>

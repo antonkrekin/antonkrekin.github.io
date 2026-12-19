@@ -71,12 +71,15 @@ a:hover .arrow { transform:translate(2px,-2px) }
 details { border-top:1px solid var(--rule) }
 details:last-child { border-bottom:1px solid var(--rule) }
 summary { display:grid; grid-template-columns:34% 1fr 24px; align-items:center; cursor:pointer; padding:29px 0; list-style:none; font-size:clamp(21px,2vw,29px); font-weight:580; letter-spacing:-.035em }
+summary:focus-visible { outline-offset:-2px; border-radius:3px }
 summary::-webkit-details-marker { display:none }
 .metric { font:500 clamp(17px,1.63vw,25px)/1.4 var(--mono); letter-spacing:-.055em; color:var(--blue) }
 summary i { width:22px; height:2px; background:currentColor; position:relative }
 summary i::after { content:""; position:absolute; inset:0; background:inherit; transform:rotate(90deg) }
 details[open] i::after { transform:none }
-details p { margin:0 7% 32px 34%; color:var(--secondary); font-size:18px }
+details p { margin:0 7% 32px 34%; color:var(--secondary); font-size:18px; text-wrap:pretty }
+details p:first-of-type { margin-bottom:.85em }
+summary span:nth-child(2) { padding-right:16px; text-wrap:balance }
 footer { background:var(--blue); color:white; padding:62px 0 35px }
 footer h2 { font-size:22px; font-weight:490; letter-spacing:-.02em }
 .mail { font-size:clamp(28px,5.75vw,88px); letter-spacing:-.065em; width:fit-content; gap:.3em; font-weight:550; margin:8px 0 0 }
