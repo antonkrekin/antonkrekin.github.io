@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anton Krekin — Senior PHP Developer (Symfony)</title>
+  <meta name="description" content="Backend engineer with 15 years of PHP experience in fintech and travel tech. I design REST APIs, tune SQL queries and integrate payment systems. I cut median API response time by 30% at DVUE by tuning MySQL indexes.">
+  <link rel="alternate" hreflang="ru" href="cv-php.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body class="cv">
+  <header class="wrap cv-nav">
+    <a href="en.html">← Portfolio</a>
+    <a href="cv-php.html" hreflang="ru" lang="ru" aria-label="Резюме на русском">RU</a>
+    <a class="download" href="assets/Anton-Krekin-Senior-PHP-en.pdf" download aria-label="Download PDF">PDF</a>
+    <a class="download word" href="assets/Anton-Krekin-Senior-PHP-en.docx" download aria-label="Download DOCX">DOCX</a>
+  </header>
+  <main class="wrap resume">
+    <nav class="versions" aria-label="Résumé versions">
+        <a href="cv-en.html">Tech Lead</a>
+        <b aria-current="page">Senior PHP Developer</b>
+    </nav>
+    <h1>Anton Krekin</h1>
+    <p class="role">Senior PHP Developer (Symfony)</p>
+    <div class="cv-contacts">
+      <a href="mailto:nevinny@gmail.com">nevinny@gmail.com</a>
+      <a href="https://t.me/zyablik">t.me/zyablik</a>
+      <a href="https://github.com/nevinny">github.com/nevinny</a>
+      <a href="https://antonkrekin.github.io/en.html">antonkrekin.github.io</a>
+    </div>
+    <p>Backend engineer with 15 years of PHP experience in fintech and travel tech. I design REST APIs, tune SQL queries and integrate payment systems. I cut median API response time by 30% at DVUE by tuning MySQL indexes.</p>
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Database design, SQL, EXPLAIN, indexing, sharding, message queues, automated testing and code review.</li>
+      <li>PHP 8, Symfony 6, Symfony 7, Doctrine ORM, API Platform, REST API, SOLID, DDD.</li>
+      <li>MySQL, PostgreSQL, Redis, RabbitMQ, Symfony Messenger, Elasticsearch, ClickHouse.</li>
+      <li>Linux, Git, Docker, GitLab CI/CD, Ansible, PHPUnit, PHPStan, Rector, Playwright, Sentry, Grafana.</li>
+    </ul>
+    <h2>Work Experience</h2>
+    <article>
+      <h3>Tech Lead</h3>
+      <p>International travel tech group (NDA)</p>
+      <div class="period">May 2026 – Present</div>
+      <ul>
+        <li>Lead a team of 3–5 developers. Develop the PHP monolith behind a car rental marketplace and review code.</li>
+        <li>Used EXPLAIN to design a composite MySQL index. With 1.47 million queued jobs, high-priority lookup time fell from 1.5–2.2 seconds to 17–28 ms.</li>
+        <li>Replaced a serialized key list with a Redis set. On each cache miss the application now adds a single entry instead of rewriting 1.47 MB.</li>
+        <li>Designed a double-entry payment ledger, computed payment splits in integer minor currency units and reconciled the ledger against finance reports.</li>
+        <li>Integrated PHPStan into CI for a PHP monolith. From July to November 2026, the team reduced baseline issues from 1,471 to 535 at the same analysis level.</li>
+      </ul>
+      <p class="stack">PHP 8.1–8.4, Symfony 6.4, MySQL, Redis, RabbitMQ, Elasticsearch, ClickHouse, Docker, GitLab CI/CD, PHPUnit, Pest, Playwright, PHPStan, Sentry, Grafana.</p>
+    </article>
+    <article>
+      <h3>Solo Founder / Backend Lead</h3>
+      <p>MinerDash</p>
+      <div class="period">March 2024 – May 2026</div>
+      <ul>
+        <li>Built a mining SaaS product from architecture through billing. Its pricing engine aggregated offers from over 20 suppliers and handled more than 6,000 requests per day.</li>
+        <li>Implemented equipment tracking, mining pool API integrations and USDT payment processing with transaction status reconciliation.</li>
+      </ul>
+      <p class="stack">PHP 8.4, Symfony 7, Symfony Messenger, REST API, MySQL, Twig, Telegram Bot API.</p>
+    </article>
+    <article>
+      <h3>Backend PHP/Symfony Developer</h3>
+      <p>DVUE</p>
+      <div class="period">July 2023 – February 2024</div>
+      <ul>
+        <li>Designed the MySQL schema and developed a Symfony 6 REST API. Cut median API response time by 30% by profiling query plans and tuning indexes.</li>
+        <li>Implemented subscriptions with retries and webhooks, and integrated Apple Pay with support for cancellations and refunds.</li>
+      </ul>
+      <p class="stack">PHP 8, Symfony 6, API Platform 3, Yii2, MySQL 8.2, Docker, Git.</p>
+    </article>
+    <article>
+      <h3>Backend PHP Developer</h3>
+      <p>Financial institution (NDA)</p>
+      <div class="period">May 2021 – June 2023</div>
+      <ul>
+        <li>Designed a settlement system for a group of companies. Built a double-entry ledger with immutable transaction history, banking API integrations and statement reconciliation.</li>
+        <li>Built customer portals for checking balances, viewing transaction history and initiating payments.</li>
+      </ul>
+      <p class="stack">PHP 8, MySQL, REST API, Linux, jQuery.</p>
+    </article>
+    <article>
+      <h3>Lead Developer</h3>
+      <p>Ecommpay</p>
+      <div class="period">June 2017 – April 2021</div>
+      <ul>
+        <li>Developed the back office of a payment platform. Reviewed technical specifications and coordinated API contracts with other engineering teams.</li>
+        <li>Sharded tables horizontally in Percona, removed N+1 queries and built full-text search in MySQL.</li>
+      </ul>
+      <p class="stack">PHP 7, Symfony 3.4, Percona 8.0, MySQL, Nginx, Git, Jira.</p>
+    </article>
+    <article>
+      <h3>Senior Developer</h3>
+      <p>Financial institution (NDA)</p>
+      <div class="period">December 2011 – June 2017</div>
+      <ul>
+        <li>Built internal services and customer portals. Established coding standards and a deployment process for the applications.</li>
+      </ul>
+      <p class="stack">PHP 5, MySQL, Apache, Linux, JavaScript, jQuery, Smarty.</p>
+    </article>
+    <h2>Languages</h2>
+    <p>Russian (native), English (B2), German (A1).</p>
+    <h2>Education</h2>
+    <p>Moscow State Institute of Engineering Ecology. Undergraduate studies in computer graphics, degree not completed.</p>
+  </main>
+</body>
+</html>

@@ -1,105 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Anton Krekin's résumé. Technical leadership, PHP/Symfony, fintech and travel tech.">
-    <title>Anton Krekin — Tech Lead Résumé</title>
-    <link rel="alternate" hreflang="ru" href="cv.html">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/style.css?v=2">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anton Krekin — Tech Lead (PHP / Symfony)</title>
+  <meta name="description" content="I lead a team of 3–5 developers building a car rental marketplace. I own backend architecture, code quality and releases. My 15 years in PHP development include designing payment systems and launching a SaaS business.">
+  <link rel="alternate" hreflang="ru" href="cv.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body class="cv">
-    <header class="wrap cv-nav">
-        <a href="en.html">← Portfolio</a>
-        <a href="cv.html" hreflang="ru" lang="ru" aria-label="Резюме на русском">RU</a>
-        <a class="download" href="assets/Anton-Krekin-en.pdf" download>Download PDF</a>
-    </header>
-
-    <main class="wrap resume">
-        <h1>Anton Krekin</h1>
-        <p class="role">Tech Lead / Senior Backend Developer</p>
-        <div class="cv-contacts">
-            <a href="mailto:nevinny@gmail.com">nevinny@gmail.com</a>
-            <a href="https://t.me/zyablik">t.me/zyablik</a>
-            <a href="https://github.com/nevinny">github.com/nevinny</a>
-            <a href="https://antonkrekin.github.io/en.html">antonkrekin.github.io</a>
-        </div>
-        <p>I’ve spent 15 years developing in PHP, from designing payment systems to launching my own SaaS product. I now lead a travel tech team and oversee architecture, releases and code quality, including reviews of AI-generated code.</p>
-
-        <h2>Experience</h2>
-
-        <article>
-            <time datetime="2026-05">May 2026 – present</time>
-            <h3>International travel tech group (NDA)</h3>
-            <p>Tech Lead</p>
-            <ul>
-                <li>Lead a team of 3–5 developers and own architecture, releases and engineering quality for a car rental marketplace and other products in the group.</li>
-                <li>Built a release pipeline with automated deployments, post-deployment checks and monitoring. The project's test suite grew from 9 to over 1,000 test files.</li>
-                <li>Reduced queue job lookup from 1.5–2.2 seconds to about 20 ms by adding a composite index.</li>
-                <li>Introduced AI coding agents with automated checks and independent reviews. Over six months, the team merged about 1,900 merge and pull requests across the group's repositories.</li>
-            </ul>
-        </article>
-
-        <article>
-            <time datetime="2024-02">February 2024 – May 2026</time>
-            <h3>MinerDash</h3>
-            <p>Solo Founder / Backend Lead</p>
-            <ul>
-                <li>Built a SaaS for industrial cryptocurrency mining. Its price aggregator sourced data from more than 20 hardware suppliers and handled over 6,000 requests per day.</li>
-                <li>Built financial analytics, equipment tracking, billing and integrations with mining pool APIs.</li>
-            </ul>
-        </article>
-
-        <article>
-            <time datetime="2023-07">July 2023 – February 2024</time>
-            <h3>DVUE</h3>
-            <p>Backend PHP/Symfony Developer</p>
-            <ul>
-                <li>Built a backend and REST API, introduced subscriptions with webhook notifications, and integrated Apple Pay.</li>
-                <li>Reduced median response time by 30% by profiling query plans and tuning indexes.</li>
-            </ul>
-        </article>
-
-        <article>
-            <time datetime="2021-05">May 2021 – June 2023</time>
-            <h3>Financial institution (NDA)</h3>
-            <p>Backend PHP Developer</p>
-            <ul>
-                <li>Designed a double-entry accounting system, integrated banking APIs and built bank statement processing.</li>
-                <li>Built customer portals for balances, transaction history and payment initiation.</li>
-            </ul>
-        </article>
-
-        <article>
-            <time datetime="2017-06">June 2017 – April 2021</time>
-            <h3>Ecommpay</h3>
-            <p>Lead Programmer</p>
-            <ul>
-                <li>Developed the payment platform's Back Office and added full-text search and guided workflows.</li>
-                <li>Introduced horizontal table sharding to reduce load on Percona.</li>
-            </ul>
-        </article>
-
-        <article>
-            <time datetime="2011-12">December 2011 – June 2017</time>
-            <h3>Financial institution (NDA)</h3>
-            <p>Lead Programmer</p>
-            <ul>
-                <li>Designed internal services and customer-facing web applications. Established coding standards and a deployment process.</li>
-            </ul>
-        </article>
-
-        <h2>Skills</h2>
-        <ul>
-            <li><strong>Architecture and backend</strong> — PHP 8, Symfony, REST APIs, API Platform, Doctrine ORM.</li>
-            <li><strong>Data and integrations</strong> — MySQL, PostgreSQL, Redis, RabbitMQ, ClickHouse, Elasticsearch.</li>
-            <li><strong>Releases and quality</strong> — GitLab CI, Docker, Ansible, PHPUnit, Pest, Playwright, PHPStan, Sentry, Grafana.</li>
-            <li><strong>Technical leadership</strong> — system design, code review, release management and development with AI agents.</li>
-        </ul>
-
-        <h2>Education</h2>
-        <p>Moscow State Institute of Environmental Engineering. Undergraduate studies.</p>
-    </main>
+  <header class="wrap cv-nav">
+    <a href="en.html">← Portfolio</a>
+    <a href="cv.html" hreflang="ru" lang="ru" aria-label="Резюме на русском">RU</a>
+    <a class="download" href="assets/Anton-Krekin-en.pdf" download aria-label="Download PDF">PDF</a>
+    <a class="download word" href="assets/Anton-Krekin-en.docx" download aria-label="Download DOCX">DOCX</a>
+  </header>
+  <main class="wrap resume">
+    <nav class="versions" aria-label="Résumé versions">
+        <b aria-current="page">Tech Lead</b>
+        <a href="cv-php-en.html">Senior PHP Developer</a>
+    </nav>
+    <h1>Anton Krekin</h1>
+    <p class="role">Tech Lead (PHP / Symfony)</p>
+    <div class="cv-contacts">
+      <a href="mailto:nevinny@gmail.com">nevinny@gmail.com</a>
+      <a href="https://t.me/zyablik">t.me/zyablik</a>
+      <a href="https://github.com/nevinny">github.com/nevinny</a>
+      <a href="https://antonkrekin.github.io/en.html">antonkrekin.github.io</a>
+    </div>
+    <p>I lead a team of 3–5 developers building a car rental marketplace. I own backend architecture, code quality and releases. My 15 years in PHP development include designing payment systems and launching a SaaS business.</p>
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Team leadership, system design, task planning, code review, CI/CD, incident analysis and production monitoring.</li>
+      <li>PHP 8, Symfony 6, Symfony 7, Doctrine ORM, API Platform, REST API, SOLID, DDD.</li>
+      <li>MySQL, PostgreSQL, Redis, RabbitMQ, Symfony Messenger, Elasticsearch, ClickHouse.</li>
+      <li>Linux, Git, Docker, GitLab CI/CD, Ansible, PHPUnit, PHPStan, Rector, Playwright, Sentry, Grafana.</li>
+    </ul>
+    <h2>Work Experience</h2>
+    <article>
+      <h3>Tech Lead</h3>
+      <p>International travel tech group (NDA)</p>
+      <div class="period">May 2026 – Present</div>
+      <ul>
+        <li>Lead technical decisions across nine workstreams. Plan tasks, review code and run incident reviews with the team.</li>
+        <li>Built a GitLab CI/CD pipeline for automated tests, staging and production deployments. Added smoke tests and monitored errors with Sentry and Grafana.</li>
+        <li>Integrated PHPStan into CI for a PHP monolith. From July to November 2026, the team reduced baseline issues from 1,471 to 535 at the same analysis level.</li>
+        <li>Used EXPLAIN to design a composite MySQL index. With 1.47 million queued jobs, high-priority lookup time fell from 1.5–2.2 seconds to 17–28 ms.</li>
+        <li>Organized a review of 1,216 tickets with eight AI agents. We verified findings against GitLab history and source code and documented the reasons for closing 90 tickets.</li>
+      </ul>
+      <p class="stack">PHP 8.1–8.4, Symfony 6.4, MySQL, Redis, RabbitMQ, Elasticsearch, ClickHouse, Docker, GitLab CI/CD, PHPUnit, Pest, Playwright, PHPStan, Sentry, Grafana.</p>
+    </article>
+    <article>
+      <h3>Solo Founder / Backend Lead</h3>
+      <p>MinerDash</p>
+      <div class="period">March 2024 – May 2026</div>
+      <ul>
+        <li>Built a mining SaaS product from architecture through billing. Its pricing engine aggregated offers from over 20 suppliers and handled more than 6,000 requests per day.</li>
+        <li>Implemented equipment tracking, mining pool API integrations and USDT payment processing with transaction status reconciliation.</li>
+      </ul>
+      <p class="stack">PHP 8.4, Symfony 7, Symfony Messenger, REST API, MySQL, Twig, Telegram Bot API.</p>
+    </article>
+    <article>
+      <h3>Backend PHP/Symfony Developer</h3>
+      <p>DVUE</p>
+      <div class="period">July 2023 – February 2024</div>
+      <ul>
+        <li>Designed the MySQL schema and developed a Symfony 6 REST API. Cut median API response time by 30% by profiling query plans and tuning indexes.</li>
+        <li>Implemented subscriptions with retries and webhooks, and integrated Apple Pay with support for cancellations and refunds.</li>
+      </ul>
+      <p class="stack">PHP 8, Symfony 6, API Platform 3, Yii2, MySQL 8.2, Docker, Git.</p>
+    </article>
+    <article>
+      <h3>Backend PHP Developer</h3>
+      <p>Financial institution (NDA)</p>
+      <div class="period">May 2021 – June 2023</div>
+      <ul>
+        <li>Designed a settlement system for a group of companies. Built a double-entry ledger with immutable transaction history, banking API integrations and statement reconciliation.</li>
+        <li>Built customer portals for checking balances, viewing transaction history and initiating payments.</li>
+      </ul>
+      <p class="stack">PHP 8, MySQL, REST API, Linux, jQuery.</p>
+    </article>
+    <article>
+      <h3>Lead Developer</h3>
+      <p>Ecommpay</p>
+      <div class="period">June 2017 – April 2021</div>
+      <ul>
+        <li>Developed the back office of a payment platform. Reviewed technical specifications and coordinated API contracts with other engineering teams.</li>
+        <li>Sharded tables horizontally in Percona, removed N+1 queries and built full-text search in MySQL.</li>
+      </ul>
+      <p class="stack">PHP 7, Symfony 3.4, Percona 8.0, MySQL, Nginx, Git, Jira.</p>
+    </article>
+    <article>
+      <h3>Senior Developer</h3>
+      <p>Financial institution (NDA)</p>
+      <div class="period">December 2011 – June 2017</div>
+      <ul>
+        <li>Built internal services and customer portals. Established coding standards and a deployment process for the applications.</li>
+      </ul>
+      <p class="stack">PHP 5, MySQL, Apache, Linux, JavaScript, jQuery, Smarty.</p>
+    </article>
+    <h2>Languages</h2>
+    <p>Russian (native), English (B2), German (A1).</p>
+    <h2>Education</h2>
+    <p>Moscow State Institute of Engineering Ecology. Undergraduate studies in computer graphics, degree not completed.</p>
+  </main>
 </body>
 </html>
